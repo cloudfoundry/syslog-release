@@ -1,0 +1,33 @@
+name: syslog
+version: 12.3.34
+commit_hash: b93d83b
+uncommitted_changes: false
+jobs:
+- name: syslog_forwarder
+  version: dd0b78a86695a9434d18f9e45f271ca2b26bac161dfac8afb38c8a1a57c168cb
+  fingerprint: dd0b78a86695a9434d18f9e45f271ca2b26bac161dfac8afb38c8a1a57c168cb
+  sha1: sha256:791dbd391bf81cf1356c2868617a9045a034b2c3cffc453b37873ad322afe33b
+  packages:
+  - blackbox
+- name: syslog_storer
+  version: 0b9c8c40802a6a1258e3dbe2eecd52bceb3d7fd9277a1e052bccc2710b08656c
+  fingerprint: 0b9c8c40802a6a1258e3dbe2eecd52bceb3d7fd9277a1e052bccc2710b08656c
+  sha1: sha256:19de839240a9de2a2646a686d4a0dc354db85de4bfe34327a2cd0c125b4ae830
+  packages: []
+packages:
+- name: blackbox
+  version: f228066699d858c8302722a909c510252f86e3aeda2a0d1d018c0452358f717f
+  fingerprint: f228066699d858c8302722a909c510252f86e3aeda2a0d1d018c0452358f717f
+  sha1: sha256:0b27756c9a4ea8da3ae9661fdf682e54c8f7b5ec508dc6974cbe980ec70fea34
+  dependencies:
+  - golang-1.27-linux
+- name: golang-1.27-linux
+  version: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  fingerprint: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  sha1: sha256:25a783cdf574df21e2492aa676282f0907a06db377eca9b73cd7efaf483fff79
+  dependencies: []
+license:
+  version: 8e4174f96e7d8edb37c82965f0c61222e80a5ea2992f55f1e7cc7f4ef800600c
+  fingerprint: 8e4174f96e7d8edb37c82965f0c61222e80a5ea2992f55f1e7cc7f4ef800600c
+  sha1: sha256:b39221693df0d2ca912c343570485ae27070755899ced4c7cca183f42d454299
+no_compression: false
